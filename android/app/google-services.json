@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "706694055336",
+    "project_id": "soporte-uvm",
+    "storage_bucket": "soporte-uvm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:706694055336:android:d9bb3ea35591c26ce7099d",
+        "android_client_info": {
+          "package_name": "com.soporte.uvm.soporte_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMELsEt402smFPuQRQ7u6sDhCBce_v6RU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
